@@ -1,0 +1,369 @@
+/******************************************************************************************************************** 
+mediaQuries at 1400px 
+************************************************************************************************************************/
+
+@media screen and (max-width: 1400px) {
+}
+
+/***********************************************************************************************************************
+ mediaQuries at 1200px 
+ *********************************************************************************************************************/
+@media screen and (max-width: 1200px) {
+  /*-------------------------------------------------------
+   common-section 
+   -----------------=------------------------------------------*/
+
+  .col-6 {
+    width: 100%;
+  }
+
+  .col-4 {
+    width: 50%;
+  }
+
+  .col-04 {
+    width: 100%;
+  }
+
+  /*---------------------------------------------------------- 
+  header-section 
+  -----------------------------------------------------------*/
+
+  .navbar-toggler {
+    display: block;
+    margin-left: 20px;
+  }
+
+  .navbar-collapse {
+    display: none;
+  }
+
+  header {
+    position: relative;
+  }
+
+  .navbar-collapse {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    backdrop-filter: blur(40px);
+  }
+
+  .navbar-collapse > ul {
+    flex-direction: column;
+    margin-right: 0;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .navbar-button {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-link {
+    margin-right: 0;
+    margin-bottom: 10px;
+    color: white;
+  }
+
+  .primary-btn > a {
+    font-size: 20px;
+    font-weight: 600;
+  }
+
+  .log-in-btn{
+    display: none;
+  }
+
+  .log-in-btn-sm{
+    display: block;
+    margin-left: auto;
+    display: flex;
+    padding:10px 20px ;
+  }
+
+ 
+  
+
+  /*-------------------------------------------------------- 
+  about-section 
+  -------------------------------------------------------------*/
+
+  .about-wrp > .row > .col-6 > .about-img > .about-img-one {
+    margin: 0 auto;
+  }
+
+  .about-wrp > .row > .col-6 > .about-img > .about-img-two {
+    margin: 0 auto;
+  }
+
+  .about-cntn {
+    text-align: center;
+  }
+
+  .cmn-btn {
+    margin: 0 auto;
+  }
+
+  /*-------------------------------------------------- 
+  service-section
+  ------------------------------------------------------- */
+
+  .service-wrp > .row > .col-4 > .service-card-cmn {
+    margin: 0 auto 20px;
+  }
+
+  .service-wrp > .row > .col-4 > .service-card-unic {
+    margin: 0 auto 20px;
+  }
+
+  .service-cntn {
+    text-align: center;
+  }
+}
+
+/****************************************************************************************************************** 
+mediaQuries at 1024px
+******************************************************************************************************************** */
+
+@media screen and (max-width: 1024px) {
+}
+
+/********************************************************************************************************************** 
+mediaQuries at 992px
+************************************************************************************************************************** */
+
+@media screen and (max-width: 992px) {
+  /*---------------- 
+  common-section 
+  ----------------*/
+  .col-4 {
+    width: 100%;
+  }
+}
+
+/******************************************************************************************************************* 
+mediaQuries at 768px 
+********************************************************************************************************************/
+
+@media screen and (max-width: 768px) {
+  /*-------------------------------------------- 
+  common-section
+  -------------------------------------------------- */
+
+  .col-3 {
+    width: 50%;
+  }
+
+  /*-------------------------------------------------------
+  banner-section 
+  -----------------------------------------------------------*/
+
+  .banner-cntn > span {
+    font-size: 14px;
+  }
+
+  .banner-hed {
+    font-size: 36px;
+  }
+
+  /*--------------------------------------------------- 
+  about-section 
+  --------------------------------------------------------*/
+
+  .about-section {
+    padding: 40px 0;
+  }
+
+  .about-img-one > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .about-img-one {
+    max-width: 310px;
+    margin-right: 12px;
+  }
+
+  .about-img-two > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .about-img-two {
+    max-width: 214px;
+  }
+
+  .about-hed {
+    font-size: 32px;
+  }
+
+  /*---------------------------------------------------- 
+  service-section 
+  -------------------------------------------------------*/
+
+  .cntn-first > h2 {
+    font-size: 32px;
+  }
+
+  .cntn-first {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .cntn-secoend {
+    max-width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .testimonial-section {
+    padding: 40px 0;
+  }
+
+  .card-first-part {
+    text-align: center;
+  }
+
+  .card-first-part > h2 {
+    font-size: 32px;
+  }
+
+  .card-secoend-part {
+    text-align: center;
+  }
+
+  .service-card-cmn {
+    text-align: center;
+  }
+
+  .service-card-unic {
+    text-align: center;
+  }
+
+  /*-------------------------------------------------- 
+  testimonial-section 
+  ------------------------------------------------------*/
+
+  .test-cntn > h2 {
+    font-size: 32px;
+  }
+
+  /*----------------------------------------------- 
+  card-section
+  ------------------------------------------------- */
+
+  .card-btn {
+    margin: 0 auto;
+  }
+  .card-icon {
+    margin: 0 auto;
+  }
+
+  /*--------------------------------------------------- 
+  footer-section 
+  --------------------------------------------------------*/
+
+  .footer-section {
+    padding: 40px 0;
+  }
+
+  .footer-wrp > .row > .col-3 > .footer-cntn {
+    text-align: center;
+    margin: 0 auto 20px;
+  }
+
+  .footer-btm {
+    margin: 10px 0;
+  }
+}
+
+/****************************************************************************************************************** 
+mediaQuries at 576px 
+************************************************************************************************************************/
+
+@media screen and (max-width: 576px) {
+  /*-------------------------------------------- 
+  common-section 
+  -------------------------------------------------*/
+
+  .col-3 {
+    width: 100%;
+  }
+
+  /*---------------------------------------- 
+  banner-section
+  ------------------------------------------ */
+
+  .banner-btn {
+    padding: 15px 20px;
+  }
+
+  /*-------------------------------------------- 
+  about-section 
+  ------------------------------------------------*/
+
+  .about-img-one > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .about-img-one {
+    max-width: 210px;
+    margin-right: 12px;
+  }
+
+  .about-img-two > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .about-img-two {
+    max-width: 144px;
+  }
+
+  /*-------------------------------------------------
+ card-section 
+ -------------------------------------------------------*/
+
+  .card-btn {
+    padding: 15px 20px;
+  }
+}
+
+/********************************************************************************************************************
+ mediaQuries at 475px 
+ *********************************************************************************************************************/
+
+@media screen and (max-width: 475px) {
+  /*-------------------------------------------
+   about-section 
+   ------------------------------------------------*/
+
+  .about-img-one > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .about-img-one {
+    max-width: 160px;
+    margin-right: 0;
+  }
+
+  .about-img-two > img {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+  }
+
+  .about-img-two {
+    max-width: 114px;
+  }
+}
